@@ -9,9 +9,9 @@ The app defaults to 640 x 480 @MJPEG codec (compressed image) if MJPEG mode is e
 | Anker| PowerConf C200| 30 | ok |--|
 | Anker| PowerConf C300| 60 | ok |--|
 | CSL| T300| 17| ok |does not reach 30 FPS|
-| DroidCam| ios/android app| 30 (free) | ok |max. FPS depending on used phone camera|
+| DroidCam| ios/android app| 30 (free/trial) | ok |max. FPS depending on used phone camera|
 | EMEET| C970 | 60 | ok |--|
-| ivCAM| ios app| 60 (free) | ok |max. FPS depending on used phone camera|
+| ivCAM| ios app| 60 (free/trial) | ok |max. FPS depending on used phone camera|
 | Logitech | c270 | 24 | ok |--|
 | Logitech | c920 | 30 | ok |--|
 | Logitech | c922 | 30/60 | ok | 60 FPS only in MJPEG Mode with setting manual resolution in config.ini |
