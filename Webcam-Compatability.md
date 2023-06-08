@@ -19,7 +19,7 @@ Here is also a good video on setup to reach 60 fps from jason https://www.youtub
 | Logitech | c920 | 30 | ok |--|
 | Logitech | c922 | 30/60 | ok | 60 FPS only in MJPEG Mode with setting manual resolution in config.ini |
 | Logitech | StreamCam| 30/60 | ok |60 FPS only in MJPEG Mode with setting manual resolution in config.ini |
-| Razer| Kiyo Pro | 60 | ok |-- |
+| Razer| Kiyo Pro | 60 | ok |60 FPS only in MJPEG Mode with setting manual resolution in config.ini |
 | Sony| PS3 Eye| 60| ok |--|
 | Sony| PS4 Camera|100| ok |PS4 mode must be enabled in config.ini|
 | Tecurs| 1080p 60 FPS |60| ok |--|
