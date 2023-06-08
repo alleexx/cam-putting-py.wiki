@@ -16,6 +16,7 @@ The app defaults to 640 x 480 @MJPEG codec (compressed image) if MJPEG mode is e
 | Logitech | c920 | 30 | ok |--|
 | Logitech | c922 | 30/60 | ok | 60 FPS only in MJPEG Mode with setting manual resolution in config.ini |
 | Logitech | StreamCam| 30/60 | ok |60 FPS only in MJPEG Mode with setting manual resolution in config.ini |
+| Razer| Kiyo Pro | 60 | ok |-- |
 | Sony| PS3 Eye| 60| ok |--|
 | Sony| PS4 Camera|120| ok |PS4 mode must be enabled in config.ini|
 | Tecurs| 1080p 60 FPS |60| ok |--|
