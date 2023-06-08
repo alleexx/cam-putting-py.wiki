@@ -12,7 +12,7 @@ Here is also a good video on setup to reach 60 fps from jason https://www.youtub
 | Anker| PowerConf C300| 60 | ok |--|
 | CSL| T300| 17| ok |does not reach 30 FPS|
 | DroidCam| ios/android app| 30 (free/trial) | ok |max. FPS depending on used phone camera|
-| ELP| 1080P Day Night IR | 60| ok | IR Camera and Fisheye distortion|
+| ELP| 1080P Day Night IR | 100| ok | IR Camera and Fisheye distortion|
 | EMEET| C970 | 60 | ok |--|
 | ivCAM| ios app| 60 (free/trial) | ok |max. FPS depending on used phone camera|
 | Logitech | c270 | 24 | ok |--|
@@ -21,6 +21,6 @@ Here is also a good video on setup to reach 60 fps from jason https://www.youtub
 | Logitech | StreamCam| 30/60 | ok |60 FPS only in MJPEG Mode with setting manual resolution in config.ini |
 | Razer| Kiyo Pro | 60 | ok |-- |
 | Sony| PS3 Eye| 60| ok |--|
-| Sony| PS4 Camera|120| ok |PS4 mode must be enabled in config.ini|
+| Sony| PS4 Camera|100| ok |PS4 mode must be enabled in config.ini|
 | Tecurs| 1080p 60 FPS |60| ok |--|
 
