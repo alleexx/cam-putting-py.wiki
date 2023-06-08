@@ -12,6 +12,7 @@ Here is also a good video on setup to reach 60 fps from jason https://www.youtub
 | Anker| PowerConf C300| 60 | ok |--|
 | CSL| T300| 17| ok |does not reach 30 FPS|
 | DroidCam| ios/android app| 30 (free/trial) | ok |max. FPS depending on used phone camera|
+| ELP| 1080P Day Night IR | 60| ok | IR Camera and Fisheye distortion|
 | EMEET| C970 | 60 | ok |--|
 | ivCAM| ios app| 60 (free/trial) | ok |max. FPS depending on used phone camera|
 | Logitech | c270 | 24 | ok |--|
