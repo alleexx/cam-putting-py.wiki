@@ -4,6 +4,8 @@ Here you can find a list of reported compatability status of webcams with the pu
 
 The app defaults to 640 x 480 @MJPEG codec (compressed image) if MJPEG mode is enabled or 640 x 480 @YUY2 codec (uncompressed image) without MJPEG. MJPEG mode does not autodetect FPS and best reolution by default so you might need to edit it in config.ini for best resolution @ best FPS setting.
 
+Here is also a good video on setup to reach 60 fps from jason https://www.youtube.com/watch?v=wy62vY95G_E&ab_channel=Jason
+
 | Maker | Model | max FPS | Status | Comment |
 | ------------- | ------------- |--- |---|---|
 | Anker| PowerConf C200| 30 | ok |--|
