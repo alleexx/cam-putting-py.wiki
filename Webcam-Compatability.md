@@ -6,6 +6,8 @@ The app defaults to 640 x 480 @MJPEG codec (compressed image) if MJPEG mode is e
 
 Here is also a good video on setup to reach 60 fps from jason https://www.youtube.com/watch?v=wy62vY95G_E&ab_channel=Jason
 
+Most recommended camera I have noticed is the **Razer Kiyo Pro 1080p**. I do not own this but it seems to be really good, especially also for overhead as it has a zoom feature.
+
 | Maker | Model | max FPS | Status | Comment |
 | ------------- | ------------- |--- |---|---|
 | Anker| PowerConf C200| 30 | ok |--|
